@@ -1,6 +1,6 @@
-**NOTE:** Vocabs editor underlying data model follows SKOS scheme, therefore, one vocabulary is expressed as one skos:ConceptScheme class. Within this document the term ‘vocabulary’ is equal to one Concept Scheme.
+**NOTE:** Vocabs editor underlying data model follows SKOS scheme, therefore, one vocabulary is expressed as one skos:ConceptScheme class. Within this document, the term ‘vocabulary’ is equal to one Concept Scheme.
 
-Vocabs editor supports the following data model elements:
+Vocabs editor supports the following data model elements.
 
 ### SKOS model
 
