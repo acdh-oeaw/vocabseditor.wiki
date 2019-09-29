@@ -10,3 +10,4 @@ The application is implemented using Python and [Django](https://www.djangoproje
 * `python manage.py makemigrations --settings=vocabseditor.settings.dev`
 * `python manage.py migrate --settings=vocabseditor.settings.dev`
 * `python manage.py runserver --settings=vocabseditor.settings.dev`
+4. SQLite database will be created automatically after running the above commands.
