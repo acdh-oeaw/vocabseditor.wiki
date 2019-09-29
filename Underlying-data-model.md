@@ -9,6 +9,12 @@ Main classes:
 * `skos:Concept`
 * `skos:Collection`
 
+Labels:
+
+* `skos:prefLabel`
+* `skos:altLabel`
+* `skos:hiddenLabel`
+
 Relationships:
 
 * `skos:broader`
