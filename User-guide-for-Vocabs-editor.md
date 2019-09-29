@@ -1,4 +1,4 @@
-# About Vocabs editor
+## About Vocabs editor
 
 **Vocabs editor** is a web-based tool for collaborative work on controlled vocabularies development.
 
